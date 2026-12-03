@@ -1,0 +1,89 @@
+# ---------------------------------------------------------------------------
+# KKLM Enterprise – configuração Apache (site estático + api/contact.php)
+# Todos os blocos estão em <IfModule>: se um módulo não existir no alojamento,
+# a regra é ignorada em vez de causar erro 500.
+# ---------------------------------------------------------------------------
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
+# Página 404 personalizada (bilingue)
+ErrorDocument 404 /404.html
+ErrorDocument 403 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# 1) HTTPS e domínio canónico (sem www). Compatível com proxies/CDN (X-Forwarded-Proto).
+RewriteCond %{HTTP_HOST} !^localhost(:\d+)?$ [NC]
+RewriteCond %{HTTP_HOST} !^127\.0\.0\.1 [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://kklm.co.mz%{REQUEST_URI} [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^www\.kklm\.co\.mz$ [NC]
+RewriteRule ^ https://kklm.co.mz%{REQUEST_URI} [R=301,L]
+
+# 2) Ficheiros de desenvolvimento nunca são servidos (caso sejam enviados por engano)
+RewriteRule ^(scripts|src|partials|i18n|data|node_modules)(/|$) - [R=404,L]
+RewriteRule ^(package(-lock)?\.json|tailwind\.config\.js|README\.md)$ - [R=404,L]
+
+# 3) URLs amigáveis: /sobre-nos -> sobre-nos.html, /loja/c/x -> loja/c/x.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>
+
+# Ficheiros ocultos (.git, .env, ...) e cópias de segurança
+<IfModule mod_authz_core.c>
+<FilesMatch "^\.(?!well-known)|\.(bak|old|orig|swp|sql|log|mjs)$">
+    Require all denied
+</FilesMatch>
+</IfModule>
+
+# Tipos MIME
+<IfModule mod_mime.c>
+AddType font/woff2 .woff2
+AddType image/webp .webp
+AddType video/mp4 .mp4
+AddType application/json .json
+AddType application/xml .xml
+</IfModule>
+
+# Compressão
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/json application/javascript text/javascript image/svg+xml
+</IfModule>
+
+# Cabeçalhos de segurança
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+Header always set Strict-Transport-Security "max-age=31536000" "expr=%{HTTPS} == 'on'"
+</IfModule>
+
+# Cache do navegador
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresDefault "access plus 1 hour"
+ExpiresByType text/html "access plus 0 seconds"
+ExpiresByType application/xml "access plus 1 day"
+ExpiresByType text/css "access plus 1 day"
+ExpiresByType application/javascript "access plus 1 day"
+ExpiresByType text/javascript "access plus 1 day"
+ExpiresByType application/json "access plus 1 day"
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType image/svg+xml "access plus 1 month"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType video/mp4 "access plus 1 month"
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
