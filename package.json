@@ -1,0 +1,16 @@
+{
+  "name": "kklm-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website institucional e loja de EPI da KKLM Enterprise LDA (site estático).",
+  "scripts": {
+    "build": "node scripts/build-assets.mjs",
+    "format": "prettier --write \"**/*.{html,css,js,json}\" --log-level warn",
+    "check": "python3 scripts/check_site.py"
+  },
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "prettier": "^3.6.2",
+    "terser": "^5.44.0"
+  }
+}

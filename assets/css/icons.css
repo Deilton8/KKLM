@@ -1,0 +1,184 @@
+/*!
+ * Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+ * Copyright 2026 Fonticons, Inc.
+ */
+@font-face {
+  font-family: 'Font Awesome 7 Free';
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url('../fonts/fa-solid.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Font Awesome 7 Free';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('../fonts/fa-regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Font Awesome 7 Brands';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url('../fonts/fa-brands.woff2') format('woff2');
+}
+
+.fa-solid,
+.fa-regular,
+.fa-brands {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: inline-block;
+  font-feature-settings: normal;
+  font-style: normal;
+  font-synthesis: none;
+  font-variant: normal;
+  line-height: 1;
+  text-align: center;
+  text-rendering: auto;
+  width: 1.25em;
+}
+
+.fa-solid,
+.fa-regular {
+  font-family: 'Font Awesome 7 Free';
+}
+
+.fa-brands {
+  font-family: 'Font Awesome 7 Brands';
+}
+
+.fa-solid {
+  font-weight: 900;
+}
+
+.fa-regular,
+.fa-brands {
+  font-weight: 400;
+}
+
+:is(.fa-solid, .fa-regular, .fa-brands)::before {
+  content: var(--fa) / '';
+}
+
+.fa-arrow-right {
+  --fa: '\f061';
+}
+.fa-arrow-up-right-from-square {
+  --fa: '\f08e';
+}
+.fa-bag-shopping {
+  --fa: '\f290';
+}
+.fa-boxes-stacked {
+  --fa: '\f468';
+}
+.fa-briefcase {
+  --fa: '\f0b1';
+}
+.fa-chart-line {
+  --fa: '\f201';
+}
+.fa-check {
+  --fa: '\f00c';
+}
+.fa-chevron-left {
+  --fa: '\f053';
+}
+.fa-chevron-right {
+  --fa: '\f054';
+}
+.fa-circle-check {
+  --fa: '\f058';
+}
+.fa-clock {
+  --fa: '\f017';
+}
+.fa-compass-drafting {
+  --fa: '\f568';
+}
+.fa-droplet {
+  --fa: '\f043';
+}
+.fa-ear-listen {
+  --fa: '\f2a2';
+}
+.fa-envelope {
+  --fa: '\f0e0';
+}
+.fa-file-signature {
+  --fa: '\f573';
+}
+.fa-fire-flame-curved {
+  --fa: '\f7e4';
+}
+.fa-handshake {
+  --fa: '\f2b5';
+}
+.fa-helmet-safety {
+  --fa: '\f807';
+}
+.fa-image {
+  --fa: '\f03e';
+}
+.fa-layer-group {
+  --fa: '\f5fd';
+}
+.fa-leaf {
+  --fa: '\f06c';
+}
+.fa-list-check {
+  --fa: '\f0ae';
+}
+.fa-magnifying-glass {
+  --fa: '\f002';
+}
+.fa-magnifying-glass-chart {
+  --fa: '\e522';
+}
+.fa-mask-face {
+  --fa: '\e1d7';
+}
+.fa-mountain {
+  --fa: '\f6fc';
+}
+.fa-pause {
+  --fa: '\f04c';
+}
+.fa-person-digging {
+  --fa: '\f85e';
+}
+.fa-play {
+  --fa: '\f04b';
+}
+.fa-plus {
+  --fa: '\2b';
+}
+.fa-road-barrier {
+  --fa: '\e562';
+}
+.fa-shield-halved {
+  --fa: '\f3ed';
+}
+.fa-sliders {
+  --fa: '\f1de';
+}
+.fa-triangle-exclamation {
+  --fa: '\f071';
+}
+.fa-truck-fast {
+  --fa: '\f48b';
+}
+.fa-utensils {
+  --fa: '\f2e7';
+}
+.fa-whatsapp {
+  --fa: '\f232';
+}
+.fa-xmark {
+  --fa: '\f00d';
+}

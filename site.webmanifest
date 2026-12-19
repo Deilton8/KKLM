@@ -1,0 +1,23 @@
+{
+  "name": "KKLM Enterprise LDA",
+  "short_name": "KKLM",
+  "lang": "pt",
+  "description": "Procurement, engenharia, consultoria, segurança no trabalho e tratamento de água em Moçambique.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#F6F8FA",
+  "theme_color": "#0F1E36",
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

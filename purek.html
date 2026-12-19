@@ -1,132 +1,514 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt" class="scroll-smooth">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>PureK – Purificador de água | KKLM Enterprise LDA</title>
-    <link rel="icon" type="image/png" sizes="64x64" href="assets/img/01-a25f8f.png">
-    <link rel="apple-touch-icon" href="assets/img/02-1660ee.png">
-    <meta name="description" content="PureK: purificador de água de instalação direta na torneira, com filtração em 6 passos, filtro de 2000 L e design compacto. Peça uma proposta à KKLM Enterprise LDA.">
-    <meta property="og:title" content="PureK – Purificador de água | KKLM Enterprise LDA">
-    <meta property="og:description" content="PureK: purificador de água de instalação direta na torneira, com filtração em 6 passos, filtro de 2000 L e design compacto. Peça uma proposta à KKLM Enterprise LDA.">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="pt_MZ">
-    <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/fonts.css">
-    <link rel="stylesheet" href="assets/css/tailwind.css">
-    <link rel="stylesheet" href="assets/fa/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/site.css">
-    <link rel="stylesheet" href="assets/css/premium.css">
-    <!--@seo--><link rel="canonical" href="https://kklm.co.mz/purek">
-<meta property="og:url" content="https://kklm.co.mz/purek">
-<meta property="og:site_name" content="KKLM Enterprise LDA">
-<meta property="og:image" content="https://kklm.co.mz/assets/img/og-kklm.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="KKLM Enterprise LDA: Uma empresa, todas as soluções">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://kklm.co.mz/assets/img/og-kklm.jpg">
-<meta property="og:locale:alternate" content="en_GB">
-<link rel="alternate" hreflang="pt" href="https://kklm.co.mz/purek">
-<link rel="alternate" hreflang="en" href="https://kklm.co.mz/en/purek">
-<link rel="alternate" hreflang="x-default" href="https://kklm.co.mz/purek"><!--/@seo-->
-    <link rel="stylesheet" href="assets/purek/purek.css">
+    <meta
+      name="description"
+      content="PureK: purificador de água de instalação direta na torneira, com filtração em 6 passos, filtro de 3000 L e design compacto. Peça proposta à KKLM Enterprise."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://kklm.co.mz/purek" />
+    <link rel="alternate" hreflang="pt" href="https://kklm.co.mz/purek" />
+    <link rel="alternate" hreflang="en" href="https://kklm.co.mz/en/purek" />
+    <link rel="alternate" hreflang="x-default" href="https://kklm.co.mz/purek" />
+    <meta name="author" content="KKLM Enterprise LDA" />
+    <meta name="theme-color" content="#0F1E36" />
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta property="og:site_name" content="KKLM Enterprise LDA" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PureK – Purificador de água | KKLM Enterprise LDA" />
+    <meta
+      property="og:description"
+      content="PureK: purificador de água de instalação direta na torneira, com filtração em 6 passos, filtro de 3000 L e design compacto. Peça proposta à KKLM Enterprise."
+    />
+    <meta property="og:url" content="https://kklm.co.mz/purek" />
+    <meta property="og:locale" content="pt_MZ" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta property="og:image" content="https://kklm.co.mz/assets/og/purek.jpg" />
+    <meta property="og:image:secure_url" content="https://kklm.co.mz/assets/og/purek.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Purificador de água PureK" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PureK – Purificador de água | KKLM Enterprise LDA" />
+    <meta
+      name="twitter:description"
+      content="PureK: purificador de água de instalação direta na torneira, com filtração em 6 passos, filtro de 3000 L e design compacto. Peça proposta à KKLM Enterprise."
+    />
+    <meta name="twitter:image" content="https://kklm.co.mz/assets/og/purek.jpg" />
+    <meta name="twitter:image:alt" content="Purificador de água PureK" />
+    <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/fa-solid.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      href="assets/img/purek-produto.webp"
+      fetchpriority="high"
+      imagesrcset="assets/img/purek-produto-480.webp 480w, assets/img/purek-produto-800.webp 800w, assets/img/purek-produto-1200.webp 1200w, assets/img/purek-produto.webp 1437w"
+      imagesizes="(max-width: 767px) 341px, 630px"
+    />
+    <link rel="stylesheet" href="assets/dist/purek.6374c6ef.min.css" />
+    <script defer src="assets/dist/core.53c3a82e.min.js"></script>
     <script defer src="assets/purek/purek.js"></script>
-</head>
-
-<body class="antialiased min-h-screen py-4 md:py-8 px-2 sm:px-4 md:px-8 max-w-[1440px] mx-auto"><!--@header--><header class="w-full mb-6 nav-sticky">
-    <div id="navPill"
-        class="relative bg-white/80 backdrop-blur-md rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between shadow-sm border border-white/60 transition-all duration-300">
-        <a href="index.html" class="flex items-center space-x-2 shrink-0"><img src="assets/img/03-e69c4e.png"
-                alt="KKLM Enterprise LDA" class="nav-lg"></a>
-        <div class="flex items-center gap-2 sm:gap-3"><a href="contactos.html#contact" class="nav-cta">Solicitar
-                proposta</a><nav class="lang" aria-label="Idioma"><span class="lang-on" aria-current="true">PT</span><a href="en/purek.html" hreflang="en" lang="en" aria-label="English">EN</a></nav><button id="menuBtn" type="button" aria-label="Abrir menu" aria-haspopup="dialog"
-                aria-expanded="false"
-                class="inline-flex items-center gap-2.5 h-10 pl-3 pr-3 sm:pl-5 bg-brand-dark hover:bg-brand-deep text-white rounded-full text-xs font-semibold transition-colors shadow-md"><span
-                    class="hidden sm:inline">Menu</span><span class="mb-ic"><b></b><b></b></span></button></div>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://kklm.co.mz/#organization",
+            "name": "KKLM Enterprise LDA",
+            "legalName": "KKLM Enterprise, Lda.",
+            "url": "https://kklm.co.mz/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://kklm.co.mz/assets/img/apple-touch-icon.png",
+              "width": 180,
+              "height": 180
+            },
+            "image": "https://kklm.co.mz/assets/img/og-kklm.jpg",
+            "email": "info@kklm.co.mz",
+            "telephone": "+258853034000",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Av. Samora Machel, N.º 03, Q. 14, Matola B",
+              "addressLocality": "Cidade da Matola",
+              "addressRegion": "Maputo",
+              "addressCountry": "MZ"
+            },
+            "areaServed": { "@type": "Country", "name": "Moçambique" },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+258853034000",
+              "email": "info@kklm.co.mz",
+              "contactType": "sales",
+              "availableLanguage": ["pt", "en"]
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://kklm.co.mz/purek#webpage",
+            "url": "https://kklm.co.mz/purek",
+            "name": "PureK – Purificador de água | KKLM Enterprise LDA",
+            "description": "PureK: purificador de água de instalação direta na torneira, com filtração em 6 passos, filtro de 3000 L e design compacto. Peça proposta à KKLM Enterprise.",
+            "inLanguage": "pt-MZ",
+            "isPartOf": { "@id": "https://kklm.co.mz/#website" },
+            "about": { "@id": "https://kklm.co.mz/#organization" },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://kklm.co.mz/assets/og/purek.jpg",
+              "width": 1200,
+              "height": 630
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://kklm.co.mz/" },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "PureK – Purificador de água",
+                "item": "https://kklm.co.mz/purek"
+              }
+            ]
+          },
+          {
+            "@type": "Product",
+            "@id": "https://kklm.co.mz/purek#product",
+            "name": "PureK",
+            "description": "PureK: purificador de água de instalação direta na torneira, com filtração em 6 passos, filtro de 3000 L e design compacto. Peça proposta à KKLM Enterprise.",
+            "image": "https://kklm.co.mz/assets/og/purek.jpg",
+            "url": "https://kklm.co.mz/purek",
+            "inLanguage": "pt-MZ",
+            "category": "Purificador de água",
+            "brand": { "@type": "Brand", "name": "PureK" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="antialiased min-h-screen py-4 md:py-8 px-2 sm:px-4 md:px-8 max-w-[1440px] mx-auto">
+    <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+    <header class="w-full mb-6 nav-sticky">
+      <div
+        id="navPill"
+        class="relative bg-white/80 backdrop-blur-md rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between shadow-sm border border-white/60 transition-all duration-300"
+      >
+        <a href="index.html" class="flex items-center space-x-2 shrink-0"
+          ><img
+            src="assets/img/03-e69c4e.webp"
+            alt="KKLM Enterprise LDA"
+            class="nav-lg"
+            width="420"
+            height="242"
+            decoding="async"
+        /></a>
+        <div class="flex items-center gap-2 sm:gap-3">
+          <a href="contactos.html#contact" class="nav-cta">Solicitar proposta</a>
+          <nav class="lang" aria-label="Idioma">
+            <span class="lang-on" aria-current="true">PT</span
+            ><a href="en/purek.html" hreflang="en" lang="en" aria-label="EN, English">EN</a>
+          </nav>
+          <button
+            id="menuBtn"
+            type="button"
+            aria-label="Abrir menu"
+            aria-haspopup="dialog"
+            aria-expanded="false"
+            class="inline-flex items-center gap-2.5 h-10 pl-3 pr-3 sm:pl-5 bg-brand-dark hover:bg-brand-deep text-white rounded-full text-xs font-semibold transition-colors shadow-md"
+          >
+            <span class="hidden sm:inline">Menu</span><span class="mb-ic"><b></b><b></b></span>
+          </button>
+        </div>
         <div id="navProg" class="nprog absolute left-8 right-8 -bottom-px h-[2px] rounded-full bg-gold"></div>
-    </div>
-</header><!--/@header-->
-    <main class="space-y-8 pk">
-<div id="purek-root" data-lang="pt" data-base=""></div>
-<div class="pk-static">
-<!--@hero--><section class="pk-hero"><div><nav class="crumb" aria-label="Migalhas"><a href="index.html">Início</a><span>/</span><span>PureK</span></nav><img class="pk-logo" src="assets/img/23-b171d2.jpg" width="286" height="110" alt="PureK, purificador de água"><h1>Água purificada diretamente na torneira</h1><p>O PureK integra tecnologia de ponta e um design sofisticado para oferecer água purificada em residências, escritórios, escolas e hospitais: elimina impurezas, cloro, bactérias e outros contaminantes, com custos reduzidos.</p><div class="pk-cta"><a class="btn" href="contactos.html#contact">Solicitar proposta <i class="fa-solid fa-arrow-right text-xs"></i></a><a class="pk-link" href="#beneficios">Ver benefícios</a></div></div><figure class="pk-hero__img"><img src="assets/img/purek-produto.jpg" width="1437" height="1095" alt="Purificador de água PureK" fetchpriority="high" decoding="async"></figure></section><!--/@hero-->
-<section class="pk-fig"><div><p class="pk-n">99%+</p><p class="pk-l">de filtragem em 6 passos</p></div><div><p class="pk-n">2000 L</p><p class="pk-l">de vida útil do filtro</p></div><div><p class="pk-n">3 anos</p><p class="pk-l">de vida útil do dispositivo</p></div><div><p class="pk-n">11</p><p class="pk-l">países com parceria exclusiva</p></div></section>
-<section class="pk-sec" id="tecnologia"><div class="pk-tech"><figure class="pk-tech__img"><img src="assets/img/purek-instalacao.jpg" width="1536" height="1024" alt="Purificador PureK ligado à torneira de uma cozinha" style="object-position:52% 40%" loading="lazy" decoding="async"></figure><div><h2>Filtração em 6 passos</h2><p class="pk-lead">Filtro de compósito eletreto-nano (Aero Hybrid Filter™) com três camadas complementares.</p><div class="pk-rows"><div><h3>Camada multifibra</h3><p>Remove pólen e poeiras grossas e prolonga a vida útil do filtro.</p></div><div><h3>Camada de fibra eletreto</h3><p>Remove poeiras finas com baixa pressão e alta eficiência.</p></div><div><h3>Camada de nanofibra</h3><p>Bloqueia germes e vírus e evita a perda de eficiência provocada pela humidade.</p></div></div></div></div></section>
-<section class="pk-sec" id="beneficios"><h2>Porquê escolher o PureK</h2><div class="pk-rows pk-2"><div><h3>Água segura</h3><p>Remove ferrugem, poeira, vírus, bactérias e manchas, com mais de 99% de filtragem em 6 passos.</p></div><div><h3>Disponível de imediato</h3><p>Não é preciso esperar até que a água seja purificada.</p></div><div><h3>Compacto</h3><p>Ocupa pouco espaço e adapta-se a qualquer cozinha ou copa.</p></div><div><h3>Sem água engarrafada</h3><p>Elimina a logística e a exposição a microplásticos associadas à água engarrafada.</p></div><div><h3>Custos mais baixos</h3><p>Redução dos custos de água para consumo.</p></div><div><h3>Mais sustentável</h3><p>Reduz resíduos plásticos, minimiza a poluição e diminui a pegada de carbono.</p></div></div></section>
-<section class="pk-dark"><div class="pk-in"><h2>Instalação e utilização</h2><div class="pk-3"><div><h3>Instalação</h3><p>Ligação direta à torneira da copa.</p></div><div><h3>Modos de operação</h3><p>Purificador (consumo) e bypass (uso geral).</p></div><div><h3>Onde usar</h3><p>Em casa, no escritório, em escolas, hospitais ou em qualquer local com torneira na cozinha.</p></div></div><div class="pk-reach"><h3>Parceria exclusiva em 11 países africanos</h3><p>África do Sul, Eswatini, Namíbia, Botswana, Zimbabué, Angola, Tanzânia, Zâmbia, Quénia, Uganda e Moçambique.</p></div></div></section>
-<section class="pk-sec"><h2>PureK e água engarrafada</h2><div class="pk-tbl"><table class="pk-cmp"><thead><tr><th>Categoria</th><th>Água engarrafada</th><th>PureK</th></tr></thead><tbody><tr><th>Custos</th><td>Custo elevado e variável</td><td>Custo baixo e previsível</td></tr><tr><th>Abastecimento</th><td>Dependente de entregas, muitas vezes atrasadas</td><td>Água filtrada contínua e sob demanda</td></tr><tr><th>Resíduos plásticos</th><td>Elevado uso de garrafas e garrafões</td><td>Zero resíduos plásticos</td></tr><tr><th>Armazenamento</th><td>Espaço para garrafas cheias e vazias</td><td>Sistema compacto, instalado no ponto de uso</td></tr><tr><th>Logística</th><td>Entregas e inventário a gerir</td><td>Sem entregas nem manuseio</td></tr><tr><th>Saúde e higiene</th><td>Risco de contaminação no manuseio das garrafas</td><td>Água limpa diretamente da torneira</td></tr></tbody></table></div></section>
-<section class="pk-sec"><h2>Documentação e certificações</h2><div class="pk-rows"><div><h3>Análise de água (LNHAA)</h3><p>Boletim do Laboratório Nacional de Higiene de Águas e Alimentos sobre água da rede tratada com o purificador, com parâmetros físico-químicos e microbiológicos (2025) e declaração de conformidade com o Regulamento sobre a Qualidade da Água para Consumo Humano (Diploma Ministerial n.º 180/2004).</p></div><div><h3>NSF International</h3><p>Carta que reconhece o fabricante Mirae Tech Co., Ltd. (Coreia) como conforme com a norma NSF/ANSI 42.</p></div><div><h3>Direitos exclusivos de venda (WIDU)</h3><p>Carta de conforto da WIDU Co., Ltd. (Coreia do Sul), de junho de 2024, que atribui à KKLM o direito exclusivo de venda dos seus produtos de tratamento de água em Moçambique e no resto de África.</p></div></div><p class="pk-note">Para consultar a documentação, contacte a nossa equipa.</p></section></div></main>
-    <!--@footer--><footer class="ft">
-    <div class="ft-t">
-        <div class="ft-b"><img class="ft-lg" src="assets/img/54-68e8b3.png" alt="KKLM Enterprise LDA">
-            <p class="ft-tag">Uma empresa, todas as soluções</p>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" class="space-y-8 pk">
+      <div id="purek-root" data-lang="pt" data-base=""></div>
+      <div class="pk-static">
+        <section class="pk-hero">
+          <div>
+            <nav class="crumb" aria-label="Migalhas">
+              <a href="index.html">Início</a><span>/</span><span>PureK</span>
+            </nav>
+            <img
+              class="pk-logo"
+              src="assets/img/23-b171d2.webp"
+              width="286"
+              height="110"
+              alt="PureK, purificador de água"
+              loading="lazy"
+              decoding="async"
+            />
+            <h1>Água filtrada diretamente na torneira</h1>
+            <p>
+              O PureK instala-se diretamente na torneira e filtra a água em 6 passos, para residências, escritórios,
+              escolas e hospitais, com custos reduzidos.
+            </p>
+            <div class="pk-cta">
+              <a class="btn" href="contactos.html#contact"
+                >Solicitar proposta <i class="fa-solid fa-arrow-right text-xs"></i></a
+              ><a class="pk-link" href="#beneficios">Ver benefícios</a>
+            </div>
+          </div>
+          <figure class="pk-hero__img">
+            <img
+              src="assets/img/purek-produto.webp"
+              width="1437"
+              height="1095"
+              alt="Purificador de água PureK"
+              fetchpriority="high"
+              decoding="async"
+              srcset="
+                assets/img/purek-produto-480.webp   480w,
+                assets/img/purek-produto-800.webp   800w,
+                assets/img/purek-produto-1200.webp 1200w,
+                assets/img/purek-produto.webp      1437w
+              "
+              sizes="(max-width: 767px) 341px, 630px"
+            />
+          </figure>
+        </section>
+        <section class="pk-fig">
+          <div>
+            <p class="pk-n">6</p>
+            <p class="pk-l">passos de filtração</p>
+          </div>
+          <div>
+            <p class="pk-n">3000 L</p>
+            <p class="pk-l">de vida útil do filtro</p>
+          </div>
+          <div>
+            <p class="pk-n">3 anos</p>
+            <p class="pk-l">de vida útil do dispositivo</p>
+          </div>
+          <div>
+            <p class="pk-n">11</p>
+            <p class="pk-l">países com parceria exclusiva</p>
+          </div>
+        </section>
+        <section class="pk-sec" id="tecnologia">
+          <div class="pk-tech">
+            <figure class="pk-tech__img">
+              <img
+                src="assets/img/purek-instalacao.webp"
+                width="1536"
+                height="1024"
+                alt="Purificador PureK ligado à torneira de uma cozinha"
+                style="object-position: 52% 40%"
+                loading="lazy"
+                decoding="async"
+                srcset="
+                  assets/img/purek-instalacao-480.webp   480w,
+                  assets/img/purek-instalacao-800.webp   800w,
+                  assets/img/purek-instalacao-1200.webp 1200w,
+                  assets/img/purek-instalacao.webp      1536w
+                "
+                sizes="(max-width: 767px) 100vw, 781px"
+              />
+            </figure>
+            <div>
+              <h2>Filtração em 6 passos</h2>
+              <p class="pk-lead">
+                Filtro de compósito eletreto-nano (Aero Hybrid Filter™) com três camadas complementares.
+              </p>
+              <div class="pk-rows">
+                <div>
+                  <h3>Camada multifibra</h3>
+                  <p>Remove pólen e poeiras grossas e prolonga a vida útil do filtro.</p>
+                </div>
+                <div>
+                  <h3>Camada de fibra eletreto</h3>
+                  <p>Remove poeiras finas com baixa pressão e alta eficiência.</p>
+                </div>
+                <div>
+                  <h3>Camada de nanofibra</h3>
+                  <p>Complementa a retenção de partículas finas e mantém a eficiência em ambientes húmidos.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="pk-sec" id="beneficios">
+          <h2>Porquê escolher o PureK</h2>
+          <div class="pk-rows pk-2">
+            <div>
+              <h3>Água filtrada</h3>
+              <p>Filtração em 6 passos para reter ferrugem, poeira e partículas.</p>
+            </div>
+            <div>
+              <h3>Disponível de imediato</h3>
+              <p>Não é preciso esperar até que a água seja purificada.</p>
+            </div>
+            <div>
+              <h3>Compacto</h3>
+              <p>Ocupa pouco espaço e adapta-se a qualquer cozinha ou copa.</p>
+            </div>
+            <div>
+              <h3>Sem água engarrafada</h3>
+              <p>Elimina a logística e a exposição a microplásticos associadas à água engarrafada.</p>
+            </div>
+            <div>
+              <h3>Custos mais baixos</h3>
+              <p>Redução dos custos de água para consumo.</p>
+            </div>
+            <div>
+              <h3>Mais sustentável</h3>
+              <p>Reduz resíduos plásticos, minimiza a poluição e diminui a pegada de carbono.</p>
+            </div>
+          </div>
+        </section>
+        <section class="pk-dark">
+          <div class="pk-in">
+            <h2>Instalação e utilização</h2>
+            <div class="pk-3">
+              <div>
+                <h3>Instalação</h3>
+                <p>Ligação direta à torneira da copa.</p>
+              </div>
+              <div>
+                <h3>Modos de operação</h3>
+                <p>Purificador (consumo) e bypass (uso geral).</p>
+              </div>
+              <div>
+                <h3>Onde usar</h3>
+                <p>Em casa, no escritório, em escolas, hospitais ou em qualquer local com torneira na cozinha.</p>
+              </div>
+            </div>
+            <div class="pk-reach">
+              <h3>Parceria exclusiva em 11 países africanos</h3>
+              <p>
+                África do Sul, Eswatini, Namíbia, Botswana, Zimbabué, Angola, Tanzânia, Zâmbia, Quénia, Uganda e
+                Moçambique.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="pk-sec">
+          <h2>PureK e água engarrafada</h2>
+          <div class="pk-tbl">
+            <table class="pk-cmp">
+              <thead>
+                <tr>
+                  <th scope="col">Categoria</th>
+                  <th scope="col">Água engarrafada</th>
+                  <th scope="col">PureK</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Custos</th>
+                  <td>Custo elevado e variável</td>
+                  <td>Custo baixo e previsível</td>
+                </tr>
+                <tr>
+                  <th scope="row">Abastecimento</th>
+                  <td>Dependente de entregas, muitas vezes atrasadas</td>
+                  <td>Água filtrada contínua e sob demanda</td>
+                </tr>
+                <tr>
+                  <th scope="row">Resíduos plásticos</th>
+                  <td>Elevado uso de garrafas e garrafões</td>
+                  <td>Menos resíduos plásticos</td>
+                </tr>
+                <tr>
+                  <th scope="row">Armazenamento</th>
+                  <td>Espaço para garrafas cheias e vazias</td>
+                  <td>Sistema compacto, instalado no ponto de uso</td>
+                </tr>
+                <tr>
+                  <th scope="row">Logística</th>
+                  <td>Entregas e inventário a gerir</td>
+                  <td>Sem entregas nem manuseio</td>
+                </tr>
+                <tr>
+                  <th scope="row">Saúde e higiene</th>
+                  <td>Risco de contaminação no manuseio das garrafas</td>
+                  <td>Água filtrada diretamente da torneira, sem manuseio de garrafas</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="pk-sec">
+          <h2>Documentação e certificações</h2>
+          <div class="pk-rows">
+            <div>
+              <h3>Análise de água (LNHAA)</h3>
+              <p>
+                Boletim do Laboratório Nacional de Higiene de Águas e Alimentos sobre água da rede tratada com o
+                purificador, com parâmetros físico-químicos e microbiológicos (2025) e declaração de conformidade com o
+                Regulamento sobre a Qualidade da Água para Consumo Humano (Diploma Ministerial n.º 180/2004).
+                <span class="pk-scope"
+                  ><b>Âmbito:</b> descreve a amostra de água analisada. Não demonstra, por si só, o desempenho do
+                  purificador com outras águas de entrada.</span
+                >
+              </p>
+            </div>
+            <div>
+              <h3>NSF International</h3>
+              <p>
+                Carta que reconhece o fabricante Mirae Tech Co., Ltd. (Coreia) como conforme com a norma NSF/ANSI 42.
+                <span class="pk-scope"
+                  ><b>Âmbito:</b> a NSF/ANSI 42 trata de efeitos estéticos, como sabor, odor e determinadas partículas.
+                  A carta refere-se ao fabricante e não equivale a certificação deste modelo nem a prova de eficácia
+                  microbiológica.</span
+                >
+              </p>
+            </div>
+            <div>
+              <h3>Direitos exclusivos de venda (WIDU)</h3>
+              <p>
+                Carta de conforto da WIDU Co., Ltd. (Coreia do Sul), de junho de 2024, que atribui à KKLM o direito
+                exclusivo de venda dos seus produtos de tratamento de água em Moçambique e no resto de África.
+              </p>
+            </div>
+          </div>
+          <p class="pk-note">
+            Para consultar a documentação completa, contacte a nossa equipa.
+            <a href="contactos.html#contact">Pedir documentação</a>
+          </p>
+        </section>
+      </div>
+    </main>
+    <footer class="ft">
+      <div class="ft-t">
+        <div class="ft-b">
+          <img
+            class="ft-lg"
+            src="assets/img/54-68e8b3.webp"
+            alt="KKLM Enterprise LDA"
+            width="640"
+            height="370"
+            loading="lazy"
+            decoding="async"
+          />
+          <p class="ft-tag">Uma empresa, todas as soluções</p>
         </div>
         <nav class="ft-c" aria-label="Rodapé">
-            <div>
-                <h3>Empresa</h3>
-                <ul>
-                    <li><a href="index.html">Início</a></li>
-                    <li><a href="sobre-nos.html#about">Sobre nós</a></li>
-                    <li><a href="industrias.html">Nossas Indústrias</a></li>
-                    <li><a href="sobre-nos.html#partners">Parceiros e clientes</a></li>
-                    <li><a href="eventos.html">Eventos</a></li>
-                    <li><a href="contactos.html#contact">Contactos</a></li>
-                </ul>
-            </div>
-            <div>
-                <h3>Indústrias</h3>
-                <ul>
-                    <li><a href="industria-petroleo-gas.html">Petróleo e Gás</a></li>
-                    <li><a href="industria-mineracao.html">Mineração</a></li>
-                    <li><a href="industria-transporte-logistica.html">Transporte e Logística</a></li>
-                    <li><a href="industria-construcao.html">Construção</a></li>
-                    <li><a href="industria-fmcg.html">FMCG</a></li>
-                    <li><a href="industria-consultoria.html">Consultoria</a></li>
-                </ul>
-            </div>
-            <div>
-                <h3>Produtos</h3>
-                <ul>
-                    <li><a href="purek.html">PureK</a></li>
-                    <li><a href="produto-dispensadores.html">Dispensadores de água</a></li>
-                    <li><a href="loja/index.html">Loja</a></li>
-                </ul>
-            </div>
-            <div>
-                <h3>Contactos</h3>
-                <ul>
-                    <li><a href="tel:+258853034000">+258 85 3034 000</a></li>
-                    <li><a href="mailto:info@kklm.co.mz">info@kklm.co.mz</a></li>
-                    <li>Matola, Maputo, Moçambique</li>
-                </ul>
-            </div>
+          <div>
+            <h3>Empresa</h3>
+            <ul>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="sobre-nos.html#about">Sobre nós</a></li>
+              <li><a href="industrias.html">Nossas Indústrias</a></li>
+              <li><a href="sobre-nos.html#partners">Parceiros e clientes</a></li>
+              <li><a href="eventos.html">Eventos</a></li>
+              <li><a href="contactos.html#contact">Contactos</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Indústrias</h3>
+            <ul>
+              <li><a href="industria-petroleo-gas.html">Petróleo e Gás</a></li>
+              <li><a href="industria-mineracao.html">Mineração</a></li>
+              <li><a href="industria-transporte-logistica.html">Transporte e Logística</a></li>
+              <li><a href="industria-construcao.html">Construção</a></li>
+              <li><a href="industria-fmcg.html">FMCG</a></li>
+              <li><a href="industria-consultoria.html">Consultoria</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Produtos</h3>
+            <ul>
+              <li><a href="purek.html">PureK</a></li>
+              <li><a href="produto-dispensadores.html">Dispensadores de água</a></li>
+              <li><a href="loja/index.html">Loja</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Contactos</h3>
+            <ul>
+              <li><a href="tel:+258853034000">+258 85 3034 000</a></li>
+              <li><a href="mailto:info@kklm.co.mz">info@kklm.co.mz</a></li>
+              <li>Matola, Maputo, Moçambique</li>
+            </ul>
+          </div>
         </nav>
-    </div>
-    <div class="ft-u">
+      </div>
+      <div class="ft-u">
         <p>© 2025–2026 KKLM Enterprise LDA. Todos os direitos reservados.</p>
-    </div>
-</footer><!--/@footer-->
+        <p><a href="privacidade.html">Aviso de privacidade</a></p>
+      </div>
+    </footer>
 
-    <div id="toast" role="status" aria-live="polite"
-        class="fixed bottom-6 right-6 z-50 bg-brand-dark text-white px-6 py-4 rounded-2xl shadow-2xl hidden flex items-center gap-3">
-        <i class="fa-solid fa-circle-check"></i>
-        <div>
-            <h5 id="toastH" class="font-bold text-sm">Pedido preparado</h5>
-            <p id="toastP" class="text-xs opacity-90">Falta só enviar: <a id="toastLink" href="mailto:info@kklm.co.mz"
-                    class="underline font-semibold">abrir o e-mail</a>.</p>
-        </div>
+    <div
+      id="toast"
+      role="status"
+      aria-live="polite"
+      class="fixed bottom-6 right-6 z-50 bg-brand-dark text-white px-6 py-4 rounded-2xl shadow-2xl hidden flex items-center gap-3"
+    >
+      <i class="fa-solid fa-circle-check"></i>
+      <div>
+        <h5 id="toastH" class="font-bold text-sm">Pedido preparado</h5>
+        <p id="toastP" class="text-xs opacity-90">
+          Falta só enviar:
+          <a id="toastLink" href="mailto:info@kklm.co.mz" class="underline font-semibold">abrir o e-mail</a>.
+        </p>
+      </div>
     </div>
-    <button id="toTop" type="button" class="btt" aria-label="Voltar ao topo" title="Voltar ao topo"><svg
-            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-            stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <path d="M12 19V5" />
-            <path d="m5 12 7-7 7 7" />
-        </svg></button>
-    <script src="assets/js/data.js"></script>
-    <script src="assets/js/site.js"></script>
-</body>
-
+    <button id="toTop" type="button" class="btt" aria-label="Voltar ao topo" title="Voltar ao topo">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path d="M12 19V5" />
+        <path d="m5 12 7-7 7 7" />
+      </svg>
+    </button>
+  </body>
 </html>

@@ -1,63 +1,103 @@
 @font-face {
-    font-family: Inter;
-    font-weight: 300;
-    font-display: swap;
-    src: url(../fonts/inter-latin-300-normal.woff2) format('woff2')
+  font-family: Inter;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../fonts/inter-latin-300-normal.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: Inter;
-    font-weight: 400;
-    font-display: swap;
-    src: url(../fonts/inter-latin-400-normal.woff2) format('woff2')
+  font-family: Inter;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/inter-latin-400-normal.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: Inter;
-    font-weight: 500;
-    font-display: swap;
-    src: url(../fonts/inter-latin-500-normal.woff2) format('woff2')
+  font-family: Inter;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/inter-latin-500-normal.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: Inter;
-    font-weight: 600;
-    font-display: swap;
-    src: url(../fonts/inter-latin-600-normal.woff2) format('woff2')
+  font-family: Inter;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/inter-latin-600-normal.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: Inter;
-    font-weight: 700;
-    font-display: swap;
-    src: url(../fonts/inter-latin-700-normal.woff2) format('woff2')
+  font-family: Inter;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/inter-latin-700-normal.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: Newsreader;
-    font-weight: 400;
-    font-display: swap;
-    src: url(../fonts/newsreader-latin-400-normal.woff2) format('woff2')
+  font-family: Newsreader;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/newsreader-latin-400-normal.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: Newsreader;
-    font-weight: 500;
-    font-display: swap;
-    src: url(../fonts/newsreader-latin-500-normal.woff2) format('woff2')
+  font-family: Newsreader;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/newsreader-latin-500-normal.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: Newsreader;
-    font-weight: 600;
-    font-display: swap;
-    src: url(../fonts/newsreader-latin-600-normal.woff2) format('woff2')
+  font-family: Newsreader;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/newsreader-latin-600-normal.woff2') format('woff2');
 }
 
 @font-face {
-    font-family: Newsreader;
-    font-style: italic;
-    font-weight: 500;
-    font-display: swap;
-    src: url(../fonts/newsreader-latin-500-italic.woff2) format('woff2')
+  font-family: Newsreader;
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/newsreader-latin-500-italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter Fallback';
+  font-weight: 400;
+  src: local('Arial');
+  size-adjust: 106.7%;
+  ascent-override: 90.8%;
+  descent-override: 22.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Inter Fallback';
+  font-weight: 700;
+  src: local('Arial Bold');
+  size-adjust: 106.7%;
+  ascent-override: 90.8%;
+  descent-override: 22.6%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Newsreader Fallback';
+  font-weight: 400;
+  src: local('Times New Roman');
+  size-adjust: 107.2%;
+  ascent-override: 68.5%;
+  descent-override: 24.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Newsreader Fallback';
+  font-weight: 700;
+  src: local('Times New Roman Bold');
+  size-adjust: 107.2%;
+  ascent-override: 68.5%;
+  descent-override: 24.7%;
+  line-gap-override: 0%;
 }
